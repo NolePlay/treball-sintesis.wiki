@@ -120,7 +120,7 @@ Hemos intentado crear un base de datos con ayuda de Danny mediante PHP pero al f
 ## OPINIÓN PERSONAL
 **David:** Ha sido una experiencia inolvidable, porque es la primera página web medio profesional que realizo y me ha gustado mucho trabajar en equipo y ya poder acostumbrarme poco a poco al trabajo de desarrollador web. He aprendido mucho por mi propia cuenta sobre HTML, CSS y JavaScript a partir de la base inicial que hemos aprendido en clase.
 
-**Manel:**
+**Manel:** HTML ha sido una de las cosas que más me ha gustado este curso y si le sumas que el tema del que trata nuestra pagina es de mi agrado personal resulta en un trabajo que he disfrutado mucho realizar y estoy muy contento con el resultado. He podido experimentar
 
 
 **Noel:**
