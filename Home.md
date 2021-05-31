@@ -27,19 +27,19 @@ Nuestra página web está principalmente desarrollada en lenguaje HTML5, CSS y J
 Nuestra página está divida en secciones para su mejor maleabilidad. La primera de estas es el Header, que contiene el logo y el nombre de la empresa en un fondo personalizado. ↓
 
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/header.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/headercss.PNG)
 
 Cuando cambiamos al dispositivo móvil el header se ajusta automáticamente escondiendo el título y mostrando el logo principalmente. ↓
 
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/header2.PNG)
-![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/headercss.PNG)
 
 Esta es la sección de la barra de navegación que permite movernos por la página de forma más cómoda. ↓
 
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barra_navegaci%C3%B3n.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barra_navegaci%C3%B3ncss.PNG)
 
 Si la página es vista desde un dispositivo móvil las secciones de la barra se comprimen en vertical. ↓
 
-![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barra_navegaci%C3%B3ncss.PNG)
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barra_navegaci%C3%B3n2.PNG)
 
 ## SECCIÓN 1
@@ -88,6 +88,7 @@ Aquí podemos ver el html del primer producto de la sección Merchandising: ↓
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/merchandising2.PNG)
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/merchandisingcss2.PNG)
 
+## Widget WhatsApp
 También disponemos de un botón estático en la parte inferior derecha de la página para que el cliente pueda comunicarse con nosotros en cualquier momento, mediante la aplicación WhatsApp. Donde te redirige instantáneamente a la aplicación para una mayor comodidad de comunicación cliente-tienda.
 
 Y el html de la sección correspondiente: ↓
