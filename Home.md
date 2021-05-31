@@ -1,8 +1,8 @@
 # --CÓMIC & MANGA-- 
 ### **Hecho por: Noel de Tena, David Hernández y Manel García.**
 ### **Profesor: Danny Larrea**
-### **02/06/2021 - SMX2**
-
+### **02/06/2021 - SMX2
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/51132-606ae6bc24374b968a4756cc0b7e2dae.png)
 # Introducción
 Pensamos en hacer una página donde el cliente pueda ver los productos, que sea cómoda para ellos con una accesibilidad sencilla pero bien desarrollada. Ordenada y dividida por secciones utilizando HTML para el contenido, CSS para el estilo, JavaScript para la ergonomía de la página y PHP para la funcionalidad y la simplificación del contenido con bases de datos. También pensamos en tener una mayor variedad de productos y no solo limitarnos a la venta de comics y manga como ocurre en la mayoría de las otras tiendas para destacar entre la competencia.
 
@@ -22,98 +22,103 @@ También intentamos hacer las bases de datos con PHP que habíamos decidido, per
 
 # Documentación del proyecto:
 Nuestra página web está principalmente desarrollada en lenguaje HTML5, CSS y JavaScript, documentado en Github. Para esto hemos utilizado el software de programación Visual Studio Code y subido a la página Netlify.
-
-(FOTO DE LOS LOGOS HTML5, CSS, JAVASCRITP, GITHUB, VISUAL STUDIO Y NETLIFY.)
-
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/html_js_css.png)
 ## HEADER
 Nuestra página está divida en secciones para su mejor maleabilidad. La primera de estas es el Header, que contiene el logo y el nombre de la empresa en un fondo personalizado. ↓
 
-(FOTO DEL HEADER)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/header.PNG)
 
 Cuando cambiamos al dispositivo móvil el header se ajusta automáticamente escondiendo el título y mostrando el logo principalmente. ↓
 
-(FOTO DEL HEADER EN MÓVIL)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/header2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/headercss.PNG)
 
 Esta es la sección de la barra de navegación que permite movernos por la página de forma más cómoda. ↓
 
-(FOTO DE LA BARRA DE NAVEGACIÓN)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barra_navegaci%C3%B3n.PNG)
 
 Si la página es vista desde un dispositivo móvil las secciones de la barra se comprimen en vertical. ↓
 
-(FOTO DE LA BARRA DE NAVEGACIÓN DESDE MÓVIL)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barra_navegaci%C3%B3ncss.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barra_navegaci%C3%B3n2.PNG)
 
 ## SECCIÓN 1
 La siguiente sección es la sección 1, que contiene los cómics que vende la tienda dueña de la página. Estos cómics están situados uno al lado del otro en líneas de 5 para abarcar mejor el espacio. Debajo de la imagen de cada cómic se encuentra su nombre, precio, la valoración estimada por los clientes y un botón de “Ver producto”. Al pasar el ratón por delante de la imagen crece en tamaño automáticamente. Pulsando el botón, lleva a una página del cómic específico que explicaremos más adelante.
 
 El div que recoge la section-1 tiene como clase relleno-lateral, que como el nombre indica le da relleno a ambos lados. Dentro del div existen otros que dividen los cómics entre ellos con la clase gallery pero el primero es para el título de la sección con la clase column-1 que hemos visto anteriormente y un h1. ↓
 
-(FOTO DE LA SECCIÓN 1 CÓMICS)
-(FOTO DEL HTML Y CSS)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/Comics.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/Comics2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/Comicshtml.PNG)
 
 ## SECCIÓN 2
 En la siguiente sección, que es la sección 2, disponemos de los mangas en stock de la tienda, están situados de la misma forma que los cómics y tiene la misma función, si pulsamos en “Ver producto” podemos ir a la página de información del cómic.
 
-Aquí podemos ver el back end del primer producto de la sección manga: ↓
+Aquí podemos ver el HTML del primer producto de la sección manga: ↓
 
-(FOTO DE LA SECCIÓN 2 MANGAS)
-(FOTO DE LA SECCIÓN 2 MANGAS EN MÓVIL)
-(FOTO DEL HTML Y CSS)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/Manga.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/manga2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/mangahtml.PNG)
 
 Seleccionamos “Ver producto” para ir a la página del cómic o manga y ver toda su información, el nombre, precio, autor, editorial, descripción y sus características correspondientes. En dispositivo móvil lo podemos ver de esta forma, colocando la foto arriba y el texto por debajo: ↓
 
-(FOTO DE LA PÁGINA DEL CÓMIC)
-(FOTO DE LA PÁGINA DEL CÓMIC EN MÓVIL)
-(FOTO DEL HTML Y CSS)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/P%C3%A1ginac%C3%B3mic.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/P%C3%A1ginaComic2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/paginaproducto1.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/paginaproducto2.PNG)
 
 ## SECCIÓN 3
 Si seguimos bajando encontraremos un apartado llamado Portadas , en el que dispone de imagen en alta resolución para que los cliente puedan descargarla e implementarla gratuitamente en su fondo de pantalla o para lo que prefieran. Consideramos que es una buena sección ya que si el cliente descarga una de las imagen y la implementa en su dispositivo se acordará de nuestra página web cada vez que mire la imagen.
 
 Aquí podemos ver el html de esta sección con sus respectivas flechas funcionales gracias a este código JavaScript: ↓
 
-(FOTO DE LA SECCIÓN PORTADAS)
-(FOTO DE LA SECCIÓN PORTADAS EN MÓVIL)
-(FOTO DEL HTML Y JAVASCRIPT)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/portadas.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/portadas2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/portadascss.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/portadashtml.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barranavegaci%C3%B3njs.PNG)
 
 ## SECCIÓN 4
 Seguidamente tenemos la sección 4 que contiene todo nuestro Merchandising de la tienda y su precio rebajado de precio un 15% en nuestras camisetas. El botón inferior del producto sirve para añadir al carrito y continuar con su compra de forma inmediata.
 
 Aquí podemos ver el html del primer producto de la sección Merchandising: ↓
 
-(FOTO DE LA SECCIÓN MERCHANDISING)
-(FOTO DE LA SECCIÓN MERCHANDISING EN MÓVIL)
-(FOTO DE HTML Y CSS)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/merchandising.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/merchandisingcss.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/merchandising2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/merchandisingcss2.PNG)
 
 También disponemos de un botón estático en la parte inferior derecha de la página para que el cliente pueda comunicarse con nosotros en cualquier momento, mediante la aplicación WhatsApp. Donde te redirige instantáneamente a la aplicación para una mayor comodidad de comunicación cliente-tienda.
 
 Y el html de la sección correspondiente: ↓
 
-(FOTO DEL BOTÓN WHATSAPP)
-(FOTO DEL BOTÓN WHATSAPP EN MÓVIL)
-(FOTO CSS Y HTML)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/widget.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/widgethtml.PNG)
 
 ## PÁGINA CONTACTO
 Si entramos en la sección Contacto podemos ver el mapa insertado de Google Maps donde sitúa la ubicación exacta de la tienda, un poco más abajo tenemos unas líneas donde el cliente puede escribir su nombre completo, el teléfono, el email y un mensaje para que el cliente pueda hacer una consulta al trabajador de la tienda. Este puede responder al mensaje enviado por el cliente mediante email o teléfono. Toda esta información personal es confidencial y se la compañía se hace responsable de los datos, explicamos todo en la misma página de contacto y visible para el cliente.
 
 Y el html de la sección: ↓
 
-(FOTO DE LA PÁGINA DE CONTACTO)
-(FOTO DE LA PÁGINA DE CONTACTO EN MÓVIL)
-(FOTO CSS Y HTML)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/contacto.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/contacto2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/contacto3.PNG)
 
 ## BARRA LATERAL
 Otros elementos que hemos modificado ha sido la barra lateral (scrollbar) de la página, cambiando el color de la barra, el color del fondo y su tamaño. 
 
 Este elemento se desarrolla a partir de css, donde podemos ver el tamaño el color y las sombras totalmente personalizado: ↓
 
-(FOTO DE UNA BARRA LATERAL NORMAL Y LUEGO LA NUESTRA YA MODIFICADA)
-(FOTO DE CSS)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barrab%C3%BAsqueda.PNG)------------------>
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barrab%C3%BAsqueda2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barranavegaci%C3%B3nhtml.PNG)
 
 ## FOOTER
 Por último, el footer con todas nuestras redes sociales, email, teléfono, localización física de la tienda y los productos asociados que se han visto anteriormente. El html de la sección correspondiente donde vemos como hemos modificado el color, el tamaño y las columnas correspondientes: ↓
 
-(FOTO DEL FOOTER)
-(FOTO DEL FOOTER DESDE MÓVIL)
-(FOTO DE HTML Y CSS)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/footer.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/footer2.PNG)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/footerhtml.PNG)
 
 ## CONCLUSIONES TÉCNICAS
 Nuestras principales conclusiones sobre este proyecto han sido que hemos perfilado nuestra página web de una forma muy ordenada y ergonómica para los clientes, perfecta para realizar una compra de un cómic, manga o incluso merchandising sobre nuestra tienda.
