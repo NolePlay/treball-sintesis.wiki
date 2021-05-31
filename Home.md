@@ -1,7 +1,7 @@
 # --CÓMIC & MANGA-- 
 ### **Hecho por: Noel de Tena, David Hernández y Manel García.**
 ### **Profesor: Danny Larrea**
-### **02/06/2021 - SMX2
+### **02/06/2021 - SMX2**
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/51132-606ae6bc24374b968a4756cc0b7e2dae.png)
 # Introducción
 Pensamos en hacer una página donde el cliente pueda ver los productos, que sea cómoda para ellos con una accesibilidad sencilla pero bien desarrollada. Ordenada y dividida por secciones utilizando HTML para el contenido, CSS para el estilo, JavaScript para la ergonomía de la página y PHP para la funcionalidad y la simplificación del contenido con bases de datos. También pensamos en tener una mayor variedad de productos y no solo limitarnos a la venta de comics y manga como ocurre en la mayoría de las otras tiendas para destacar entre la competencia.
