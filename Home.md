@@ -3,8 +3,11 @@
 ### **Profesor: Danny Larrea**
 ### **02/06/2021 - SMX2**
 
-# Que vamos a hacer?
+# Introducción
 Pensamos en hacer una página donde el cliente pueda ver los productos, que sea cómoda para ellos con una accesibilidad sencilla pero bien desarrollada. Ordenada y dividida por secciones utilizando HTML para el contenido, CSS para el estilo, JavaScript para la ergonomía de la página y PHP para la funcionalidad y la simplificación del contenido con bases de datos. También pensamos en tener una mayor variedad de productos y no solo limitarnos a la venta de comics y manga como ocurre en la mayoría de las otras tiendas para destacar entre la competencia.
+
+# Introduction
+We wanted to make a webpage where the client could see the products, that is comfortable for them with easy accessibility but well developed. Organized and divided by sections using HTML for the content, CSS for the styles, JavaScript for ergonomic and PHP for the functionality and simplicity of the content with databases. We also thought of having a variety of products and not only selling comics and manga like it happens in the most other shops between the competence.
 
 (FOTO DEL GRÁFICO DE QUE HEMOS HECHO)
 
