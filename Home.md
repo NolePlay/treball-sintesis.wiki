@@ -132,7 +132,7 @@ Hemos intentado crear un base de datos con ayuda de Danny mediante PHP pero al f
 **Manel:** HTML ha sido una de las cosas que más me ha gustado este curso y si le sumas que el tema del que trata nuestra pagina es de mi agrado personal resulta en un trabajo que he disfrutado mucho realizar y estoy muy contento con el resultado. He podido experimentar con las herramientas que hemos utilizado durante este curso además de algunas cosas más avanzadas que me han condicionado a la hora de elegir mi trayectoria futura.
 
 
-**Noel:**
+**Noel:** Empecé el proyecto un poco desanimado se podría decir, cansado ya de todo el curso pero a la vez motivado por ser el último trabajo del curso. A mi personalmente me gusta bastante HTML más que nada por que lo entiendo y creo que se me da bastante bien. Este proyecto me ha servido para seguir mejorando tanto en trabajo en equipo como en HTML y CSS. Ha sido una experiencia inolvidable.
 
 
 ## WEBGRAFÍA
