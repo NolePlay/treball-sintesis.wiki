@@ -9,7 +9,7 @@ Pensamos en hacer una página donde el cliente pueda ver los productos, que sea 
 # Introduction
 We wanted to make a webpage where the client could see the products, that is comfortable for them with easy accessibility but well developed. Organized and divided by sections using HTML for the content, CSS for the styles, JavaScript for ergonomic and PHP for the functionality and simplicity of the content with databases. We also thought of having a variety of products and not only selling comics and manga like it happens in the most other shops between the competence.
 
-(FOTO DEL GRÁFICO DE QUE HEMOS HECHO)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/grafico1.PNG)
 
 # Cómo lo vamos a hacer?
 Empezamos haciendo varios iconos para la página y al final elegimos el que nos pareció mejor. Dividimos la tarea entre los tres, David y Noel construyeron y estilizaron la página inicial mientras Manel elegía los cómics y los manga que aparecerán en ella y construía las páginas individuales de estos.
@@ -18,7 +18,7 @@ David incorporó unos posters para ofrecer a los clientes algo gratuito como mue
 Después tuvimos la idea de agregar camisetas a los productos para poder ofrecer una mayor variedad y artículos que se pudiesen utilizar en el dia a dia. 
 También intentamos hacer las bases de datos con PHP que habíamos decidido, pero al final decidimos continuar con los lenguajes que conocemos mejor.
 
-(FOTO DE LA PLANIFICACIÓN)
+![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/planificaci%C3%B3n.PNG)
 
 # Documentación del proyecto:
 Nuestra página web está principalmente desarrollada en lenguaje HTML5, CSS y JavaScript, documentado en Github. Para esto hemos utilizado el software de programación Visual Studio Code y subido a la página Netlify.
