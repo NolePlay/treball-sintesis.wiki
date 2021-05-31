@@ -115,7 +115,7 @@ Este elemento se desarrolla a partir de css, donde podemos ver el tamaño el col
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/barranavegaci%C3%B3nhtml.PNG)
 
 ## FOOTER
-Por último, el footer con todas nuestras redes sociales, email, teléfono, localización física de la tienda y los productos asociados que se han visto anteriormente. El html de la sección correspondiente donde vemos como hemos modificado el color, el tamaño y las columnas correspondientes: ↓
+Por último, el footer con todas nuestras redes sociales, donde si seleccionas una, te redirige en una nueva página para que puedas ver nuestras novedades. Email, teléfono, localización física de la tienda y los productos asociados que se han visto anteriormente. El html de la sección correspondiente donde vemos como hemos modificado el color, el tamaño y las columnas correspondientes: ↓
 
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/footer.PNG)
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/footer2.PNG)
