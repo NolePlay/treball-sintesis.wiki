@@ -88,7 +88,7 @@ Aquí podemos ver el html del primer producto de la sección Merchandising: ↓
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/merchandising2.PNG)
 ![](https://github.com/NolePlay/treball-sintesis/blob/main/documentaci%C3%B3n/merchandisingcss2.PNG)
 
-## Widget WhatsApp
+## WIDGET WHATSAPP
 También disponemos de un botón estático en la parte inferior derecha de la página para que el cliente pueda comunicarse con nosotros en cualquier momento, mediante la aplicación WhatsApp. Donde te redirige instantáneamente a la aplicación para una mayor comodidad de comunicación cliente-tienda.
 
 Y el html de la sección correspondiente: ↓
